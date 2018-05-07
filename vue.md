@@ -1,0 +1,1 @@
+## 组件中，this.$router为什么可以访问到router
