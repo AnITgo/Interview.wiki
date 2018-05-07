@@ -1,5 +1,5 @@
 ## node模块原理
-`var module = {`
+```var module = {`
   `id:'hello',`
   `exports:{}`
 `}`
@@ -13,4 +13,4 @@
   `return module.exports;`
 `}`
 `var exported = load(module);`
-`save(module, exported);`
+`save(module, exported);```
