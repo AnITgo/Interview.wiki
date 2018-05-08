@@ -19,7 +19,7 @@ ul.addEventLister('click',function(e){
     l = l.parentNode;
   }
   if(l){
-    console.log();
+    console.log('点击事件内容');
   }
 })
 ```
