@@ -7,7 +7,7 @@ position有五个属性：
 * fixed 绝对定位，相对于浏览器窗口进行定位，脱离文档流
 * inherit 继承父元素属性
 ## css实现三角形
-```js
+```css
 <div class='triangle'></div>
 .triangle {
   border: 100px solid transparent;
