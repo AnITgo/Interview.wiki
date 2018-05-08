@@ -24,3 +24,14 @@ ul.addEventLister('click',function(e){
   }
 })；
 ```
+## 事件机制
+## 事件的执行顺序
+绑定事件的三种方法：
+1. onclick (包含两种方法，一种在标签中声明onclick，一种在js代码中添加onclick事件)
+2. addEventListener()
+3. href='javescript:fun()'
+三者的执行顺序如下：
+1. 若标签中存在onclick，且js代码中没有添加onclick事件，则首先执行标签中onclick
+2. 若标签中存在onclick，且js代码中有添加onclick事件，则覆盖掉标签中的onclick事件
+3. js代码中的事件按代码顺序执行
+4. href中的事件总是最后执行
