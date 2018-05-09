@@ -1,3 +1,17 @@
+## 实现继承的几种方法
+```js
+
+```
+## new操作符
+```js
+function anotherNew(){
+  var obj = new Object(); //从Object.prototype上克隆一个对象
+  var constructor = [].shift.call(arguments); // 取得外部传入的构造器
+  obj.__proto__ = constructor.prototype;   // 指向正确的原型
+  var ret = constructor.apply(obj,arguments); //借用外部传入的构造器给obj设置属性
+  return typeof obj === 'object' ? ret : obj; //确保构造器总是返回一个对象
+}
+```
 ## 理解代码
 ```js
 var bind = Function.prototype.call.bind(Function.prototype.bind)
