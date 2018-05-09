@@ -1,4 +1,7 @@
-## var bind = Function.prototype.call.bind(Function.prototype.bind)
+## 理解代码
+```js
+var bind = Function.prototype.call.bind(Function.prototype.bind)
+```
 ## ES6有哪些新特性
 ## 长连接
 ## 跨域请求
