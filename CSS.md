@@ -1,4 +1,45 @@
 ## 实现三栏布局的方法
+
+圣杯布局
+
+```css
+<div class='container'>
+  <div class='main'><div>
+  <div class='left'><div>
+  <div class='right'></div>
+<div>
+.container{
+  margin-left:100px;
+  margin-right:300px;
+}
+.main{
+  width:100%;
+  height:200px;
+  float:left;
+}
+.left{
+  width:100px;
+  height:200px;
+  float:left;
+  margin-left:-100%;
+  position:relative;
+  left:-100px;
+}
+.right{
+  width:300px;
+  height:200px;
+  float:left;
+  margin-left:-300px;
+  position:relative;
+  left:300px;
+}
+```
+双飞翼布局
+
+```css
+
+```
+
 ## flex
 ## css中position有哪些属性？
 position有五个属性：
