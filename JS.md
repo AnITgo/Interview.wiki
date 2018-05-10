@@ -1,5 +1,11 @@
 ## promise
 promise对象只有三种状态：pending未完成、fulfilled已完成、rejected已失败。并且promise对象只能从pending到fulfilled或者从pending到rejected。promise的返回值也需要是promise对象。
+
+
+promise的缺点：
+1. 无法取消，一旦创建就会立即执行，无法中途取消
+2. 如果不设置回调函数，无法获得promise内部抛出的错误
+3. 在pending状态时，无法得知目前进展到哪一步
 ## 实现继承的几种方法
 ```js
   
