@@ -1,4 +1,5 @@
 ## promise
+promise对象只有三种状态：pending未完成、fulfilled已完成、rejected已失败。并且promise对象只能从pending到fulfilled或者从pending到rejected。promise的返回值也需要是promise对象。
 ## 实现继承的几种方法
 ```js
   
