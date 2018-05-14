@@ -8,7 +8,7 @@
 ```
 
 ```js
-var links = document.querySelector(#links);
+var links = document.querySelector('#links');
 links.addEventListener('click', function(e){
   var a = e.target;
   if(a.tagName == 'A'){
