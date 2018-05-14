@@ -21,6 +21,11 @@ links.addEventListener('click', function(e){
 })
 ```
 
+ps: 弹出提示框的其他方法：
+```html
+<a href="https://www.baidu.com" onclick="if(confirm('确认吗？')==false)return false;">
+```
+必须onclick中return false
 
 ## promise
 promise对象只有三种状态：pending未完成、fulfilled已完成、rejected已失败。并且promise对象只能从pending到fulfilled或者从pending到rejected。promise的返回值也需要是promise对象。
