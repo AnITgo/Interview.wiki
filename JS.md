@@ -1,3 +1,27 @@
+## HTML+CSS+Js 实现监听所有的标签<a>，实现用户点击<a>时，若网址中含有数字，则弹出确认框，点击确认后进行跳转。
+```html
+<div id="links">
+  <a href="https://www.baidu.com"></a>
+  <a href="https://www.google.com"></a>
+  <a href="https://www.12306.com"></a>
+</div>
+```
+
+```js
+var links = document.querySelector(#links);
+links.addEventListener('click', function(e){
+  var a = e.target;
+  if(a.tagName == 'A'){
+    if(a.href.search(/\d/)>0){
+      if(confirm('链接中有数字') == false){
+        e.preventDefault();
+      }
+    }
+  }
+})
+```
+
+
 ## promise
 promise对象只有三种状态：pending未完成、fulfilled已完成、rejected已失败。并且promise对象只能从pending到fulfilled或者从pending到rejected。promise的返回值也需要是promise对象。
 
